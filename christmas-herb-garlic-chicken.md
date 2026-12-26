@@ -12,3 +12,4 @@ strawbery jam for chicken
 
  Cook until internal temperature reaches 165°F (74°C) and the outside is browned.
 3. Rest for 5 minutes before serving alongside your holiday sides.
+bake 40 min.
